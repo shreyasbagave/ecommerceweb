@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopMart - Online Shopping</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">ShopMart</a>
+
+            <div class="delivery">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <span style="font-size: 0.7rem; opacity: 0.9;">Deliver to</span><br>
+                    <span>India</span>
+                </div>
+            </div>
+
+            <div class="search-wrap">
+                <form class="search-bar" action="products.html" method="get">
+                    <select class="search-cat" name="cat" aria-label="Category">
+                        <option value="">All</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="mobiles">Mobiles</option>
+                        <option value="books">Books</option>
+                    </select>
+                    <input type="text" name="q" placeholder="Search for products, brands and more" aria-label="Search">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+
+            <ul class="nav-right">
+                <li><a href="#"><i class="fas fa-globe"></i> EN</a></li>
+                <li><a href="#login"><i class="fas fa-user"></i> Account</a></li>
+                <li><a href="#orders"><i class="fas fa-box"></i> Orders</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="count">2</span></a></li>
+                <li><a href="wallet.html"><i class="fas fa-wallet"></i> Wallet</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Category Navigation Bar -->
+    <nav class="cat-nav">
+        <div class="cat-inner">
+            <a href="products.html" class="cat-all"><i class="fas fa-bars"></i> All Categories</a>
+            <a href="products.html?cat=fresh">Fresh</a>
+            <a href="products.html?cat=electronics">Electronics</a>
+            <a href="products.html?cat=fashion">Fashion</a>
+            <a href="products.html?cat=mobiles">Mobiles</a>
+            <a href="products.html?cat=books">Books</a>
+            <a href="products.html?cat=appliances">Appliances</a>
+            <a href="products.html?cat=home">Home & Kitchen</a>
+            <a href="products.html?deals=1">Today's Deals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Banner -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Big Shopping Days</h1>
+                <p>Up to 70% off on top brands. Limited time offer on electronics, fashion and more.</p>
+                <a href="products.html" class="btn">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-th-large"></i> Featured Categories</h2>
+            <div class="cat-grid">
+                <a href="products.html?cat=electronics" class="cat-tile">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=128&q=80" alt="Electronics">
+                    <span>Electronics</span>
+                </a>
+                <a href="products.html?cat=fashion" class="cat-tile">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=128&q=80" alt="Fashion">
+                    <span>Fashion</span>
+                </a>
+                <a href="products.html?cat=groceries" class="cat-tile">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=128&q=80" alt="Groceries">
+                    <span>Groceries</span>
+                </a>
+                <a href="products.html?cat=appliances" class="cat-tile">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=128&q=80" alt="Appliances">
+                    <span>Appliances</span>
+                </a>
+                <a href="products.html?cat=books" class="cat-tile">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=128&q=80" alt="Books">
+                    <span>Books</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Deals of the Day -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-bolt"></i> Deals of the Day</h2>
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=240&q=80" alt="Headphones" class="deal-img">
+                    <div class="deal-info">
+                        <div class="title">Wireless Headphones</div>
+                        <div class="price">₹2,499 <span class="old">₹3,999</span></div>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=240&q=80" alt="Smart Watch" class="deal-img">
+                    <div class="deal-info">
+                        <div class="title">Smart Watch</div>
+                        <div class="price">₹4,499 <span class="old">₹5,999</span></div>
+                    </div>
+                </div>
+                <div class="deal-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=240&q=80" alt="Running Shoes" class="deal-img">
+                    <div class="deal-info">
+                        <div class="title">Running Shoes</div>
+                        <div class="price">₹2,999 <span class="old">₹4,299</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-fire"></i> Trending Products</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <span class="badge">20% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Wireless Headphones" class="product-img">
+                    <h3 class="product-title">Wireless Bluetooth Headphones with Noise Cancellation</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(2,341)</span></div>
+                    <div class="product-price">₹2,499 <span class="mrp">₹3,199</span> <span class="off">22% off</span></div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist" title="Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="badge">15% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch Fitness Tracker with Heart Rate</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(1,892)</span></div>
+                    <div class="product-price">₹4,999 <span class="mrp">₹5,999</span> <span class="off">17% off</span></div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist" title="Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="badge">30% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Leather Backpack" class="product-img">
+                    <h3 class="product-title">Leather Laptop Backpack with USB Charging</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(856)</span></div>
+                    <div class="product-price">₹1,899 <span class="mrp">₹2,699</span> <span class="off">30% off</span></div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist" title="Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <span class="badge">25% OFF</span>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Running Shoes" class="product-img">
+                    <h3 class="product-title">Men's Running Shoes Lightweight Sports</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(3,201)</span></div>
+                    <div class="product-price">₹3,299 <span class="mrp">₹4,499</span> <span class="off">27% off</span></div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist" title="Wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-trophy"></i> Best Sellers</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Bluetooth Speaker" class="product-img">
+                    <h3 class="product-title">Portable Bluetooth Speaker Waterproof</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(4,102)</span></div>
+                    <div class="product-price">₹1,599</div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80" alt="Cotton T-Shirt" class="product-img">
+                    <h3 class="product-title">Men's Cotton T-Shirt Premium Quality</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(5,678)</span></div>
+                    <div class="product-price">₹599 <span class="mrp">₹799</span></div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&q=80" alt="Coffee Maker" class="product-img">
+                    <h3 class="product-title">Programmable Coffee Maker 12 Cup</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(2,445)</span></div>
+                    <div class="product-price">₹3,499</div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1507473886375-c6a805f64280?w=400&q=80" alt="Desk Lamp" class="product-img">
+                    <h3 class="product-title">LED Desk Lamp Adjustable Brightness</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(1,234)</span></div>
+                    <div class="product-price">₹899</div>
+                    <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">Quick View</a>
+                    </div>
+                    <div class="card-actions-row">
+                        <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                        <a href="product-detail.html" class="btn-quickview">View Product</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Top Electronics -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-laptop"></i> Top Electronics</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <span class="badge">BESTSELLER</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones" class="product-img">
+                    <h3 class="product-title">Wireless Headphones</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(2,341)</span></div>
+                    <div class="product-price">₹2,499</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(1,892)</span></div>
+                    <div class="product-price">₹4,999</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(4,102)</span></div>
+                    <div class="product-price">₹1,599</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Fashion Section -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-tshirt"></i> Fashion</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80" alt="T-Shirt" class="product-img">
+                    <h3 class="product-title">Cotton T-Shirt</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(5,678)</span></div>
+                    <div class="product-price">₹599</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Shoes" class="product-img">
+                    <h3 class="product-title">Running Shoes</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(3,201)</span></div>
+                    <div class="product-price">₹3,299</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Backpack" class="product-img">
+                    <h3 class="product-title">Leather Backpack</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(856)</span></div>
+                    <div class="product-price">₹1,899</div>
+                    <div class="card-actions">
+                        <a href="cart.html" class="btn-add">Add to Cart</a>
+                        <a href="product-detail.html" class="btn-view">View</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Top Brands -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-crown"></i> Top Brands</h2>
+            <div class="brands-grid">
+                <a href="products.html?brand=1" class="brand-tile"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=128&q=80" alt="Brand"><span>Brand A</span></a>
+                <a href="products.html?brand=2" class="brand-tile"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=128&q=80" alt="Brand"><span>Brand B</span></a>
+                <a href="products.html?brand=3" class="brand-tile"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=128&q=80" alt="Brand"><span>Brand C</span></a>
+                <a href="products.html?brand=4" class="brand-tile"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=128&q=80" alt="Brand"><span>Brand D</span></a>
+                <a href="products.html?brand=5" class="brand-tile"><img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=128&q=80" alt="Brand"><span>Brand E</span></a>
+            </div>
+        </section>
+
+        <!-- Recommended for You (horizontal scroll) -->
+        <section class="section-block scroll-section">
+            <h3>Recommended for You</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones" class="product-img">
+                    <h3 class="product-title">Wireless Headphones</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹2,499</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹4,999</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Backpack" class="product-img">
+                    <h3 class="product-title">Leather Backpack</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹1,899</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Shoes" class="product-img">
+                    <h3 class="product-title">Running Shoes</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹3,299</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹1,599</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recently Viewed -->
+        <section class="section-block scroll-section">
+            <h3>Recently Viewed</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80" alt="T-Shirt" class="product-img">
+                    <h3 class="product-title">Cotton T-Shirt</h3>
+                    <div class="product-price">₹599</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&q=80" alt="Coffee Maker" class="product-img">
+                    <h3 class="product-title">Coffee Maker</h3>
+                    <div class="product-price">₹3,499</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1507473886375-c6a805f64280?w=400&q=80" alt="Desk Lamp" class="product-img">
+                    <h3 class="product-title">Desk Lamp</h3>
+                    <div class="product-price">₹899</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="section-block">
+            <h2 class="section-title"><i class="fas fa-comments"></i> What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="reviewer">Rahul S.</div>
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">Fast delivery and exactly as described. The headphones are great quality. Will order again!</p>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer">Priya M.</div>
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="review-text">Best online shopping experience. Good packaging and the product was in perfect condition.</p>
+                </div>
+                <div class="review-card">
+                    <div class="reviewer">Amit K.</div>
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                    <p class="review-text">Great prices and quick delivery. Customer support was helpful when I had a query.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <h3><i class="fas fa-envelope"></i> Subscribe to Our Newsletter</h3>
+            <p>Get the latest deals, new arrivals and exclusive offers delivered to your inbox.</p>
+            <form class="newsletter-form" action="#" method="post">
+                <input type="email" placeholder="Enter your email" aria-label="Email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Terms</h4>
+                <ul>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShopMart. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

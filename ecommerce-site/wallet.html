@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet - ShopMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">ShopMart</a>
+            <div class="delivery">
+                <i class="fas fa-map-marker-alt"></i>
+                <div><span style="font-size: 0.7rem; opacity: 0.9;">Deliver to</span><br><span>India</span></div>
+            </div>
+            <div class="search-wrap">
+                <form class="search-bar" action="products.html" method="get">
+                    <select class="search-cat" name="cat"><option value="">All</option></select>
+                    <input type="text" name="q" placeholder="Search for products, brands and more">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <ul class="nav-right">
+                <li><a href="#"><i class="fas fa-globe"></i> EN</a></li>
+                <li><a href="#login"><i class="fas fa-user"></i> Account</a></li>
+                <li><a href="#orders"><i class="fas fa-box"></i> Orders</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="count">2</span></a></li>
+                <li><a href="wallet.html"><i class="fas fa-wallet"></i> Wallet</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <nav class="cat-nav">
+        <div class="cat-inner">
+            <a href="products.html" class="cat-all"><i class="fas fa-bars"></i> All Categories</a>
+            <a href="products.html?cat=electronics">Electronics</a>
+            <a href="products.html?cat=fashion">Fashion</a>
+            <a href="products.html?cat=mobiles">Mobiles</a>
+            <a href="products.html?deals=1">Today's Deals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="wallet-layout">
+            <section class="wallet-card">
+                <h2><i class="fas fa-wallet"></i> Available Balance</h2>
+                <p class="balance">₹5,240.00</p>
+                <a href="#" class="btn-add-money"><i class="fas fa-plus"></i> Add Money</a>
+            </section>
+
+            <!-- Transaction History -->
+            <section class="wallet-section">
+                <h3><i class="fas fa-history"></i> Transaction History</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Recent transactions</p>
+                <table class="transaction-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08 Mar 2025</td>
+                            <td>Added to Wallet</td>
+                            <td>+₹2,000</td>
+                            <td class="status-success">Credited</td>
+                        </tr>
+                        <tr>
+                            <td>05 Mar 2025</td>
+                            <td>Order #ORD12345 - Payment</td>
+                            <td>−₹1,899</td>
+                            <td class="status-debit">Debited</td>
+                        </tr>
+                        <tr>
+                            <td>01 Mar 2025</td>
+                            <td>Refund for Order #ORD12340</td>
+                            <td>+₹599</td>
+                            <td class="status-success">Credited</td>
+                        </tr>
+                        <tr>
+                            <td>28 Feb 2025</td>
+                            <td>Order #ORD12338 - Payment</td>
+                            <td>−₹2,499</td>
+                            <td class="status-debit">Debited</td>
+                        </tr>
+                        <tr>
+                            <td>25 Feb 2025</td>
+                            <td>Added to Wallet</td>
+                            <td>+₹5,000</td>
+                            <td class="status-success">Credited</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShopMart. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

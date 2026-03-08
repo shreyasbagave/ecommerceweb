@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - ShopMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">ShopMart</a>
+            <div class="delivery">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <span style="font-size: 0.7rem; opacity: 0.9;">Deliver to</span><br>
+                    <span>India</span>
+                </div>
+            </div>
+            <div class="search-wrap">
+                <form class="search-bar" action="products.html" method="get">
+                    <select class="search-cat" name="cat" aria-label="Category">
+                        <option value="">All</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="mobiles">Mobiles</option>
+                    </select>
+                    <input type="text" name="q" placeholder="Search for products, brands and more" aria-label="Search">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <ul class="nav-right">
+                <li><a href="#"><i class="fas fa-globe"></i> EN</a></li>
+                <li><a href="#login"><i class="fas fa-user"></i> Account</a></li>
+                <li><a href="#orders"><i class="fas fa-box"></i> Orders</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="count">2</span></a></li>
+                <li><a href="wallet.html"><i class="fas fa-wallet"></i> Wallet</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <nav class="cat-nav">
+        <div class="cat-inner">
+            <a href="products.html" class="cat-all"><i class="fas fa-bars"></i> All Categories</a>
+            <a href="products.html?cat=fresh">Fresh</a>
+            <a href="products.html?cat=electronics">Electronics</a>
+            <a href="products.html?cat=fashion">Fashion</a>
+            <a href="products.html?cat=mobiles">Mobiles</a>
+            <a href="products.html?cat=books">Books</a>
+            <a href="products.html?cat=appliances">Appliances</a>
+            <a href="products.html?cat=home">Home & Kitchen</a>
+            <a href="products.html?deals=1">Today's Deals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="products-layout">
+            <!-- Left Sidebar Filters -->
+            <aside class="sidebar">
+                <h3><i class="fas fa-filter"></i> Filters</h3>
+
+                <div class="filter-section">
+                    <div class="filter-section-title">Popular Shopping Ideas</div>
+                    <div class="filter-links">
+                        <a href="products.html?idea=giftcards">Gift Cards</a>
+                        <a href="products.html?cat=mobiles">Mobile</a>
+                        <a href="products.html?cat=fashion">Fashion</a>
+                        <a href="products.html?cat=footwear">Footwear</a>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-section-title">Delivery Day</div>
+                    <div class="filter-links">
+                        <a href="products.html?delivery=today">Get it Today</a>
+                        <a href="products.html?delivery=tomorrow">Get it Tomorrow</a>
+                        <a href="products.html?delivery=2days">Get it in 2 Days</a>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-section-title">Price</div>
+                    <div class="filter-links">
+                        <a href="products.html?min=0&max=500">₹0 – ₹500</a>
+                        <a href="products.html?min=500&max=1000">₹500 – ₹1000</a>
+                        <a href="products.html?min=1000&max=5000">₹1000 – ₹5000</a>
+                        <a href="products.html?min=5000&max=10000">₹5000 – ₹10000</a>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label for="brand">Brand</label>
+                    <select id="brand" name="brand">
+                        <option value="">All Brands</option>
+                        <option value="brand1">Brand A</option>
+                        <option value="brand2">Brand B</option>
+                        <option value="brand3">Brand C</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Rating</label>
+                    <div class="rating-options">
+                        <label class="filter-option"><input type="checkbox" name="rating" value="4"> <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> & up</label>
+                        <label class="filter-option"><input type="checkbox" name="rating" value="3"> <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> & up</label>
+                        <label class="filter-option"><input type="checkbox" name="rating" value="2"> <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i></span> & up</label>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Results -->
+            <div class="products-main">
+                <div class="page-header">
+                    <h1>Search Results</h1>
+                </div>
+                <div class="product-grid">
+                    <article class="product-card">
+                        <span class="badge">20% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Wireless Headphones" class="product-img">
+                        <h3 class="product-title">Wireless Bluetooth Headphones with Noise Cancellation</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(2,341)</span></div>
+                        <div class="product-price">₹2,499 <span class="mrp">₹3,199</span> <span class="off">22% off</span></div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist" title="Wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge">15% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                        <h3 class="product-title">Smart Watch Fitness Tracker with Heart Rate</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(1,892)</span></div>
+                        <div class="product-price">₹4,999 <span class="mrp">₹5,999</span> <span class="off">17% off</span></div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge">30% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Leather Backpack" class="product-img">
+                        <h3 class="product-title">Leather Laptop Backpack with USB Charging</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(856)</span></div>
+                        <div class="product-price">₹1,899 <span class="mrp">₹2,699</span> <span class="off">30% off</span></div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge">25% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1507473886375-c6a805f64280?w=400&q=80" alt="Desk Lamp" class="product-img">
+                        <h3 class="product-title">LED Desk Lamp Adjustable Brightness</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></span> <span class="count">(1,234)</span></div>
+                        <div class="product-price">₹899 <span class="mrp">₹1,199</span> <span class="off">25% off</span></div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <span class="badge">27% OFF</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Running Shoes" class="product-img">
+                        <h3 class="product-title">Men's Running Shoes Lightweight Sports</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(3,201)</span></div>
+                        <div class="product-price">₹3,299 <span class="mrp">₹4,499</span> <span class="off">27% off</span></div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Bluetooth Speaker" class="product-img">
+                        <h3 class="product-title">Portable Bluetooth Speaker Waterproof</h3>
+                        <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span> <span class="count">(4,102)</span></div>
+                        <div class="product-price">₹1,599</div>
+                        <div class="product-delivery"><i class="fas fa-truck"></i> FREE delivery</div>
+                        <div class="card-actions">
+                            <a href="cart.html" class="btn-add">Add to Cart</a>
+                            <a href="product-detail.html" class="btn-view">Quick View</a>
+                        </div>
+                        <div class="card-actions-row">
+                            <a href="#" class="btn-wishlist"><i class="far fa-heart"></i></a>
+                            <a href="product-detail.html" class="btn-quickview">View Product</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Contact</a></li></ul></div>
+            <div class="footer-col"><h4>Help</h4><ul><li><a href="#">FAQs</a></li><li><a href="#">Terms</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 ShopMart. All rights reserved.</p></div>
+    </footer>
+</body>
+</html>

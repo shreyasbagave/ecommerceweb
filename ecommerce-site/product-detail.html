@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireless Bluetooth Headphones - ShopMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">ShopMart</a>
+            <div class="delivery">
+                <i class="fas fa-map-marker-alt"></i>
+                <div><span style="font-size: 0.7rem; opacity: 0.9;">Deliver to</span><br><span>India</span></div>
+            </div>
+            <div class="search-wrap">
+                <form class="search-bar" action="products.html" method="get">
+                    <select class="search-cat" name="cat"><option value="">All</option></select>
+                    <input type="text" name="q" placeholder="Search for products, brands and more">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <ul class="nav-right">
+                <li><a href="#"><i class="fas fa-globe"></i> EN</a></li>
+                <li><a href="#login"><i class="fas fa-user"></i> Account</a></li>
+                <li><a href="#orders"><i class="fas fa-box"></i> Orders</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="count">2</span></a></li>
+                <li><a href="wallet.html"><i class="fas fa-wallet"></i> Wallet</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <nav class="cat-nav">
+        <div class="cat-inner">
+            <a href="products.html" class="cat-all"><i class="fas fa-bars"></i> All Categories</a>
+            <a href="products.html?cat=electronics">Electronics</a>
+            <a href="products.html?cat=fashion">Fashion</a>
+            <a href="products.html?cat=mobiles">Mobiles</a>
+            <a href="products.html?deals=1">Today's Deals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Product Layout -->
+        <div class="pdp-layout">
+            <div class="pdp-images">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80" alt="Wireless Headphones" class="main-img">
+                <div class="pdp-thumbs">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=120&q=80" alt="View 1" class="active">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=120&q=80" alt="View 2">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=120&q=80" alt="View 3">
+                </div>
+            </div>
+            <div class="pdp-info">
+                <p class="pdp-brand">Brand: AudioPro</p>
+                <h1 class="pdp-title">Wireless Bluetooth Headphones with Active Noise Cancellation</h1>
+                <div class="pdp-rating">
+                    <span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                    <span>2,341 ratings</span>
+                </div>
+                <div class="pdp-price">
+                    ₹2,499 <span class="mrp">₹3,199</span> <span class="off">22% off</span>
+                </div>
+                <p class="pdp-desc">Premium over-ear wireless headphones with active noise cancellation. Up to 30 hours battery life, Bluetooth 5.0, foldable design with travel pouch. Perfect for music, calls and commuting.</p>
+                <ul class="pdp-features">
+                    <li>Active noise cancellation</li>
+                    <li>30-hour battery life</li>
+                    <li>Bluetooth 5.0</li>
+                    <li>Foldable with travel pouch</li>
+                    <li>Comfortable padded ear cushions</li>
+                </ul>
+                <div class="pdp-qty">
+                    <label>Quantity:</label>
+                    <select name="qty">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                <div class="pdp-buttons">
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                    <a href="cart.html" class="btn-buy-now">Buy Now</a>
+                </div>
+                <p class="pdp-delivery"><i class="fas fa-truck"></i> FREE delivery. Delivery by Tomorrow.</p>
+            </div>
+        </div>
+
+        <!-- Recommended for You -->
+        <section class="section-block scroll-section">
+            <h3>Recommended for you</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹4,999</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹1,599</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Backpack" class="product-img">
+                    <h3 class="product-title">Leather Backpack</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹1,899</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1507473886375-c6a805f64280?w=400&q=80" alt="Desk Lamp" class="product-img">
+                    <h3 class="product-title">Desk Lamp</h3>
+                    <div class="rating"><span class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span></div>
+                    <div class="product-price">₹899</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Frequently Bought Together -->
+        <section class="section-block scroll-section">
+            <h3>Frequently bought together</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones" class="product-img">
+                    <h3 class="product-title">Wireless Headphones</h3>
+                    <div class="product-price">₹2,499</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="product-price">₹1,599</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Similar Products -->
+        <section class="section-block scroll-section">
+            <h3>Similar products</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones 2" class="product-img">
+                    <h3 class="product-title">Over-Ear Headphones</h3>
+                    <div class="product-price">₹1,999</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones 3" class="product-img">
+                    <h3 class="product-title">Noise Cancelling Headset</h3>
+                    <div class="product-price">₹3,299</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="product-price">₹4,999</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Customers also viewed -->
+        <section class="section-block scroll-section">
+            <h3>Customers also viewed</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="product-price">₹4,999</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Backpack" class="product-img">
+                    <h3 class="product-title">Leather Backpack</h3>
+                    <div class="product-price">₹1,899</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="product-price">₹1,599</div>
+                    <a href="product-detail.html" class="btn-view">View</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Best sellers in this category -->
+        <section class="section-block scroll-section">
+            <h3>Best sellers in Electronics</h3>
+            <div class="scroll-row">
+                <article class="product-card">
+                    <span class="badge">#1</span>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&q=80" alt="Headphones" class="product-img">
+                    <h3 class="product-title">Wireless Headphones</h3>
+                    <div class="product-price">₹2,499</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <span class="badge">#2</span>
+                    <img src="https://images.unsplash.com/photo-1545454670-7fcf10110515?w=400&q=80" alt="Speaker" class="product-img">
+                    <h3 class="product-title">Bluetooth Speaker</h3>
+                    <div class="product-price">₹1,599</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+                <article class="product-card">
+                    <span class="badge">#3</span>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Smart Watch" class="product-img">
+                    <h3 class="product-title">Smart Watch</h3>
+                    <div class="product-price">₹4,999</div>
+                    <a href="cart.html" class="btn-add">Add to Cart</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Contact</a></li></ul></div>
+            <div class="footer-col"><h4>Help</h4><ul><li><a href="#">FAQs</a></li><li><a href="#">Terms</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 ShopMart. All rights reserved.</p></div>
+    </footer>
+</body>
+</html>

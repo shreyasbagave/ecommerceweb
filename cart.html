@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Shop</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Your Cart</h1>
+                <div class="cart-wrap">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <a href="product-1.html" class="cart-product">
+                                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=80&q=80" alt="Wireless Headphones">
+                                        <span>Wireless Headphones</span>
+                                    </a>
+                                </td>
+                                <td>₹2,499</td>
+                                <td>1</td>
+                                <td>₹2,499</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a href="product-2.html" class="cart-product">
+                                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&q=80" alt="Smart Watch">
+                                        <span>Smart Watch</span>
+                                    </a>
+                                </td>
+                                <td>₹4,999</td>
+                                <td>1</td>
+                                <td>₹4,999</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="cart-total">
+                        <p><strong>Total: ₹7,498</strong></p>
+                        <a href="products.html" class="btn btn-outline">Continue shopping</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Cart</a>
+            </div>
+            <p class="copyright">&copy; 2025 Shop. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

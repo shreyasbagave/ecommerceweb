@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Perfumes – Luxe Noir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Luxe Noir</a>
+      <nav>
+        <ul class="nav-main">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="shop.html#f-men">Men</a></li>
+          <li><a href="shop.html#f-women">Women</a></li>
+          <li><a href="shop.html#f-kids">Kids</a></li>
+          <li><a href="shop.html#f-gifts">Gift Sets</a></li>
+          <li><a href="shop.html#f-new">New Arrivals</a></li>
+          <li><a href="shop.html#f-bestseller">Best Sellers</a></li>
+          <li><a href="wallet.html">Wallet</a></li>
+          <li><a href="#search">Search</a></li>
+          <li><a href="#login">Account</a></li>
+          <li><a href="cart.html" class="cart-link">🛒 Cart</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="search-overlay" id="search">
+    <div class="search-box">
+      <form action="shop.html" method="get">
+        <input type="text" name="q" placeholder="Search fragrances..." />
+      </form>
+      <a href="#" class="close-search">Close</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="shop-wrap">
+      <input type="radio" name="fg" id="filter-all-gender" class="filter-input" checked>
+      <input type="radio" name="fg" id="filter-men" class="filter-input">
+      <input type="radio" name="fg" id="filter-women" class="filter-input">
+      <input type="radio" name="fg" id="filter-kids" class="filter-input">
+      <input type="radio" name="fg" id="filter-unisex" class="filter-input">
+      <input type="radio" name="ft" id="filter-all-type" class="filter-input" checked>
+      <input type="radio" name="ft" id="filter-floral" class="filter-input">
+      <input type="radio" name="ft" id="filter-woody" class="filter-input">
+      <input type="radio" name="ft" id="filter-citrus" class="filter-input">
+      <input type="radio" name="ft" id="filter-fresh" class="filter-input">
+      <input type="radio" name="ft" id="filter-spicy" class="filter-input">
+      <input type="radio" name="ft" id="filter-aquatic" class="filter-input">
+      <input type="radio" name="ft" id="filter-fruity" class="filter-input">
+      <input type="radio" name="ft" id="filter-musk" class="filter-input">
+      <input type="radio" name="ft" id="filter-sweet" class="filter-input">
+      <input type="radio" name="ft" id="filter-oriental" class="filter-input">
+      <input type="radio" name="fp" id="filter-all-price" class="filter-input" checked>
+      <input type="radio" name="fp" id="filter-price-under1000" class="filter-input">
+      <input type="radio" name="fp" id="filter-price-1k3k" class="filter-input">
+      <input type="radio" name="fp" id="filter-price-3k6k" class="filter-input">
+      <input type="radio" name="fp" id="filter-price-6k" class="filter-input">
+      <input type="radio" name="fcat" id="filter-all-cat" class="filter-input" checked>
+      <input type="radio" name="fcat" id="filter-luxury" class="filter-input">
+      <input type="radio" name="fcat" id="filter-limited" class="filter-input">
+      <input type="radio" name="fcat" id="filter-travel" class="filter-input">
+      <input type="radio" name="fcat" id="filter-gifts" class="filter-input">
+      <input type="radio" name="fextra" id="filter-all-extra" class="filter-input" checked>
+      <input type="radio" name="fextra" id="filter-new" class="filter-input">
+      <input type="radio" name="fextra" id="filter-bestseller" class="filter-input">
+
+      <aside class="sidebar">
+        <h3>Filters</h3>
+        <div class="filter-group">
+          <span class="filter-label">Gender</span>
+          <label for="filter-all-gender" class="filter-opt">All</label>
+          <label for="filter-men" class="filter-opt" id="f-men">Men</label>
+          <label for="filter-women" class="filter-opt" id="f-women">Women</label>
+          <label for="filter-kids" class="filter-opt" id="f-kids">Kids</label>
+          <label for="filter-unisex" class="filter-opt" id="f-unisex">Unisex</label>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Fragrance Type</span>
+          <label for="filter-all-type" class="filter-opt">All</label>
+          <label for="filter-floral" class="filter-opt">Floral</label>
+          <label for="filter-woody" class="filter-opt">Woody</label>
+          <label for="filter-citrus" class="filter-opt">Citrus</label>
+          <label for="filter-fresh" class="filter-opt">Fresh</label>
+          <label for="filter-spicy" class="filter-opt">Spicy</label>
+          <label for="filter-aquatic" class="filter-opt">Aquatic</label>
+          <label for="filter-fruity" class="filter-opt">Fruity</label>
+          <label for="filter-musk" class="filter-opt">Musk</label>
+          <label for="filter-sweet" class="filter-opt">Sweet</label>
+          <label for="filter-oriental" class="filter-opt">Oriental</label>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Price</span>
+          <label for="filter-all-price" class="filter-opt">Any</label>
+          <label for="filter-price-under1000" class="filter-opt">Under ₹1000</label>
+          <label for="filter-price-1k3k" class="filter-opt">₹1000 – ₹3000</label>
+          <label for="filter-price-3k6k" class="filter-opt">₹3000 – ₹6000</label>
+          <label for="filter-price-6k" class="filter-opt">₹6000+</label>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Collection</span>
+          <label for="filter-all-cat" class="filter-opt">All</label>
+          <label for="filter-luxury" class="filter-opt">Luxury</label>
+          <label for="filter-limited" class="filter-opt">Limited Edition</label>
+          <label for="filter-travel" class="filter-opt">Travel Size</label>
+          <label for="filter-gifts" class="filter-opt" id="f-gifts">Gift Sets</label>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Quick</span>
+          <label for="filter-all-extra" class="filter-opt">All</label>
+          <label for="filter-new" class="filter-opt" id="f-new">New Arrivals</label>
+          <label for="filter-bestseller" class="filter-opt" id="f-bestseller">Best Sellers</label>
+        </div>
+      </aside>
+
+      <div class="products-main">
+        <h2 class="section-title">Perfumes</h2>
+        <div class="product-grid">
+          <article class="product-card women floral price-6k longevity-long coll-luxury premium bestseller">
+            <span class="badge">18% OFF</span>
+            <a href="product.html#1"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&q=80" alt="Midnight Rose" class="product-card-img" /><span class="brand-name">Chanel</span><span class="product-card-gender">Women</span><h3 class="product-card-title">Midnight Rose</h3><div class="product-card-rating">★★★★★ 4.9</div><div class="product-card-price">₹8,990 <span class="mrp">₹10,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#1" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card men woody price-6k longevity-extra bestseller">
+            <span class="badge">17% OFF</span>
+            <a href="product.html#2"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&q=80" alt="Sapphire Noir" class="product-card-img" /><span class="brand-name">Dior</span><span class="product-card-gender">Men</span><h3 class="product-card-title">Sapphire Noir</h3><div class="product-card-rating">★★★★★ 4.8</div><div class="product-card-price">₹12,490 <span class="mrp">₹14,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#2" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card unisex citrus price-1k3k longevity-medium coll-travel">
+            <span class="badge">17% OFF</span>
+            <a href="product.html#3"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&q=80" alt="Éclat de Citron" class="product-card-img" /><span class="brand-name">Gucci</span><span class="product-card-gender">Unisex</span><h3 class="product-card-title">Éclat de Citron</h3><div class="product-card-rating">★★★★☆ 4.6</div><div class="product-card-price">₹2,490 <span class="mrp">₹2,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#3" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card women floral price-6k longevity-long coll-luxury premium bestseller">
+            <span class="badge">16% OFF</span>
+            <a href="product.html#4"><img src="https://images.unsplash.com/photo-1595425970377-c8fbcd1cacd8?w=400&q=80" alt="Velvet Bloom" class="product-card-img" /><span class="brand-name">Tom Ford</span><span class="product-card-gender">Women</span><h3 class="product-card-title">Velvet Bloom</h3><div class="product-card-rating">★★★★★ 4.9</div><div class="product-card-price">₹10,490 <span class="mrp">₹12,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#4" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card men woody price-6k longevity-long bestseller">
+            <span class="badge">17% OFF</span>
+            <a href="product.html#5"><img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=400&q=80" alt="Ember & Smoke" class="product-card-img" /><span class="brand-name">Versace</span><span class="product-card-gender">Men</span><h3 class="product-card-title">Ember & Smoke</h3><div class="product-card-rating">★★★★☆ 4.7</div><div class="product-card-price">₹9,490 <span class="mrp">₹11,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#5" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card unisex aquatic price-3k6k longevity-medium">
+            <span class="badge">21% OFF</span>
+            <a href="product.html#6"><img src="https://images.unsplash.com/photo-1619994121345-2212ee2d3256?w=400&q=80" alt="Ocean Breeze" class="product-card-img" /><span class="brand-name">Chanel</span><span class="product-card-gender">Unisex</span><h3 class="product-card-title">Ocean Breeze</h3><div class="product-card-rating">★★★★☆ 4.5</div><div class="product-card-price">₹5,490 <span class="mrp">₹6,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#6" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card men oriental price-6k longevity-extra coll-luxury premium bestseller">
+            <span class="badge">16% OFF</span>
+            <a href="product.html#7"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&q=80" alt="Royal Oud" class="product-card-img" /><span class="brand-name">Chanel</span><span class="product-card-gender">Men</span><h3 class="product-card-title">Royal Oud</h3><div class="product-card-rating">★★★★★ 4.9</div><div class="product-card-price">₹15,990 <span class="mrp">₹18,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#7" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card women oriental price-6k longevity-long coll-limited premium bestseller new">
+            <span class="badge">14% OFF</span>
+            <a href="product.html#8"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&q=80" alt="Nuit Blanche" class="product-card-img" /><span class="brand-name">Dior</span><span class="product-card-gender">Women</span><h3 class="product-card-title">Nuit Blanche</h3><div class="product-card-rating">★★★★★ 4.8</div><div class="product-card-price">₹11,990 <span class="mrp">₹13,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#8" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card unisex spicy price-6k longevity-medium coll-gifts new">
+            <span class="badge">16% OFF</span>
+            <a href="product.html#9"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&q=80" alt="Spice Route" class="product-card-img" /><span class="brand-name">Gucci</span><span class="product-card-gender">Unisex</span><h3 class="product-card-title">Spice Route</h3><div class="product-card-rating">★★★★☆ 4.6</div><div class="product-card-price">₹7,990 <span class="mrp">₹9,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#9" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card women floral price-3k6k longevity-medium new">
+            <span class="badge">19% OFF</span>
+            <a href="product.html#10"><img src="https://images.unsplash.com/photo-1595425970377-c8fbcd1cacd8?w=400&q=80" alt="Pure Jasmine" class="product-card-img" /><span class="brand-name">Tom Ford</span><span class="product-card-gender">Women</span><h3 class="product-card-title">Pure Jasmine</h3><div class="product-card-rating">★★★★☆ 4.7</div><div class="product-card-price">₹6,490 <span class="mrp">₹7,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#10" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card men fresh price-3k6k longevity-light new">
+            <span class="badge">18% OFF</span>
+            <a href="product.html#11"><img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=400&q=80" alt="Cedar & Sage" class="product-card-img" /><span class="brand-name">Versace</span><span class="product-card-gender">Men</span><h3 class="product-card-title">Cedar & Sage</h3><div class="product-card-rating">★★★★☆ 4.5</div><div class="product-card-price">₹4,490 <span class="mrp">₹5,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#11" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card unisex sweet price-6k longevity-long coll-luxury premium bestseller new">
+            <span class="badge">16% OFF</span>
+            <a href="product.html#12"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&q=80" alt="Golden Hour" class="product-card-img" /><span class="brand-name">Dior</span><span class="product-card-gender">Unisex</span><h3 class="product-card-title">Golden Hour</h3><div class="product-card-rating">★★★★★ 4.9</div><div class="product-card-price">₹13,490 <span class="mrp">₹15,990</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#12" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card kids fruity price-under1000 longevity-light">
+            <span class="badge">25% OFF</span>
+            <a href="product.html#13"><img src="https://images.unsplash.com/photo-1619994121345-2212ee2d3256?w=400&q=80" alt="Berry Bubbles" class="product-card-img" /><span class="brand-name">Chanel</span><span class="product-card-gender">Kids</span><h3 class="product-card-title">Berry Bubbles</h3><div class="product-card-rating">★★★★☆ 4.3</div><div class="product-card-price">₹899 <span class="mrp">₹1,199</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#13" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card kids citrus price-1k3k longevity-light">
+            <span class="badge">19% OFF</span>
+            <a href="product.html#14"><img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&q=80" alt="Sunny Drops" class="product-card-img" /><span class="brand-name">Dior</span><span class="product-card-gender">Kids</span><h3 class="product-card-title">Sunny Drops</h3><div class="product-card-rating">★★★★☆ 4.4</div><div class="product-card-price">₹1,290 <span class="mrp">₹1,590</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#14" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card kids fresh price-1k3k longevity-light new">
+            <span class="badge">17% OFF</span>
+            <a href="product.html#15"><img src="https://images.unsplash.com/photo-1595425970377-c8fbcd1cacd8?w=400&q=80" alt="Cotton Cloud" class="product-card-img" /><span class="brand-name">Gucci</span><span class="product-card-gender">Kids</span><h3 class="product-card-title">Cotton Cloud</h3><div class="product-card-rating">★★★★☆ 4.5</div><div class="product-card-price">₹1,890 <span class="mrp">₹2,290</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#15" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card women floral price-3k6k longevity-medium">
+            <span class="badge">16% OFF</span>
+            <a href="product.html#16"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&q=80" alt="First Bloom" class="product-card-img" /><span class="brand-name">Versace</span><span class="product-card-gender">Women</span><h3 class="product-card-title">First Bloom</h3><div class="product-card-rating">★★★★☆ 4.2</div><div class="product-card-price">₹3,590 <span class="mrp">₹4,290</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#16" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card men fresh price-3k6k longevity-long premium bestseller">
+            <span class="badge">20% OFF</span>
+            <a href="product.html#17"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400&q=80" alt="Blue Pulse" class="product-card-img" /><span class="brand-name">Tom Ford</span><span class="product-card-gender">Men</span><h3 class="product-card-title">Blue Pulse</h3><div class="product-card-rating">★★★★☆ 4.6</div><div class="product-card-price">₹5,990 <span class="mrp">₹7,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#17" class="btn btn-view">View Details</a></div>
+          </article>
+          <article class="product-card women musk price-1k3k longevity-medium coll-travel new">
+            <span class="badge">20% OFF</span>
+            <a href="product.html#18"><img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=400&q=80" alt="Velvet Dreams" class="product-card-img" /><span class="brand-name">Dior</span><span class="product-card-gender">Women</span><h3 class="product-card-title">Velvet Dreams</h3><div class="product-card-rating">★★★★☆ 4.4</div><div class="product-card-price">₹2,790 <span class="mrp">₹3,490</span></div></a>
+            <div class="product-card-actions"><a href="cart.html" class="btn btn-add-cart">Add to Cart</a><a href="product.html#18" class="btn btn-view">View Details</a></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col"><h4>About Us</h4><ul><li><a href="#">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Privacy</h4><ul><li><a href="#">Privacy Policy</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 Luxe Noir.</div>
+  </footer>
+</body>
+</html>

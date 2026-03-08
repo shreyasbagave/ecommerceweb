@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - ShopMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="logo">ShopMart</a>
+            <div class="delivery">
+                <i class="fas fa-map-marker-alt"></i>
+                <div><span style="font-size: 0.7rem; opacity: 0.9;">Deliver to</span><br><span>India</span></div>
+            </div>
+            <div class="search-wrap">
+                <form class="search-bar" action="products.html" method="get">
+                    <select class="search-cat" name="cat"><option value="">All</option></select>
+                    <input type="text" name="q" placeholder="Search for products, brands and more">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            <ul class="nav-right">
+                <li><a href="#"><i class="fas fa-globe"></i> EN</a></li>
+                <li><a href="#login"><i class="fas fa-user"></i> Account</a></li>
+                <li><a href="#orders"><i class="fas fa-box"></i> Orders</a></li>
+                <li><a href="cart.html" class="nav-cart"><i class="fas fa-shopping-cart"></i> Cart <span class="count">3</span></a></li>
+                <li><a href="wallet.html"><i class="fas fa-wallet"></i> Wallet</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <nav class="cat-nav">
+        <div class="cat-inner">
+            <a href="products.html" class="cat-all"><i class="fas fa-bars"></i> All Categories</a>
+            <a href="products.html?cat=electronics">Electronics</a>
+            <a href="products.html?cat=fashion">Fashion</a>
+            <a href="products.html?cat=mobiles">Mobiles</a>
+            <a href="products.html?deals=1">Today's Deals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h1><i class="fas fa-shopping-cart"></i> Your Cart (3 items)</h1>
+        </div>
+
+        <div class="cart-layout">
+            <!-- Cart Items -->
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=160&q=80" alt="Wireless Headphones" class="item-img">
+                    <div>
+                        <div class="item-name">Wireless Bluetooth Headphones with Noise Cancellation</div>
+                    </div>
+                    <div class="item-price">₹2,499</div>
+                    <div class="item-qty">
+                        <select name="qty" aria-label="Quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="item-subtotal">₹2,499</div>
+                    <div class="item-remove"><a href="#">Remove</a></div>
+                </div>
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=160&q=80" alt="Smart Watch" class="item-img">
+                    <div>
+                        <div class="item-name">Smart Watch Fitness Tracker with Heart Rate</div>
+                    </div>
+                    <div class="item-price">₹4,999</div>
+                    <div class="item-qty">
+                        <select name="qty" aria-label="Quantity">
+                            <option value="1">1</option>
+                            <option value="2" selected>2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="item-subtotal">₹9,998</div>
+                    <div class="item-remove"><a href="#">Remove</a></div>
+                </div>
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=160&q=80" alt="Leather Backpack" class="item-img">
+                    <div>
+                        <div class="item-name">Leather Laptop Backpack with USB Charging</div>
+                    </div>
+                    <div class="item-price">₹1,899</div>
+                    <div class="item-qty">
+                        <select name="qty" aria-label="Quantity">
+                            <option value="1" selected>1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="item-subtotal">₹1,899</div>
+                    <div class="item-remove"><a href="#">Remove</a></div>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <aside class="cart-summary">
+                <h3>Price Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal (3 items)</span>
+                    <span>₹14,396</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Charges</span>
+                    <span style="color: var(--success);">FREE</span>
+                </div>
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span style="color: var(--success);">−₹500</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>₹13,896</span>
+                </div>
+                <a href="#" class="btn-checkout"><i class="fas fa-lock"></i> Proceed to Checkout</a>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShopMart. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
